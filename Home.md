@@ -1,4 +1,4 @@
-![Yarnn logo](/yarnn_fm/app/assets/images/yarnn-text-logo-red.png)
+![Yarnn logo](http://yarnn_fm/app/assets/images/yarnn-text-logo-red.png)
 This wiki is intended to document things in the Yarnn.FM app, to make it easier to understand what's going on with the site, white certain choices were made, etc. It should explain what all the features are, any pertinent info pertaining to each feature, etc. 
 
 # What is Yarnn.FM?
